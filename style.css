@@ -3,6 +3,7 @@
 @font-face{font-family:Poppins;src:url('assets/fonts/poppins-semibold.ttf') format('truetype');font-weight:600;font-style:normal;font-display:swap}
 @font-face{font-family:Poppins;src:url('assets/fonts/poppins-bold.ttf') format('truetype');font-weight:700;font-style:normal;font-display:swap}
 @font-face{font-family:Poppins;src:url('assets/fonts/poppins-extrabold.ttf') format('truetype');font-weight:800;font-style:normal;font-display:swap}
+@import url('https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400..700;1,400..700&display=swap');
 :root{--forest:#003d2c;--deep:#002b20;--green:#008322;--lime:#8cef3f;--ink:#09231b;--paper:#f4f8f5;--white:#fff;--line:#dce7df;--shadow:0 10px 22px #123c2510}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:105px}
@@ -70,8 +71,8 @@ nav>a:hover::after,nav>a[aria-current=location]::after{transform:scaleX(1)}
 .hero h1{position:relative;width:max-content;margin:0 0 17px;font-size:clamp(60px,6.2vw,90px);font-weight:800;line-height:.94;letter-spacing:-2.8px;text-transform:uppercase}
 .candidate-surname{display:inline-flex;align-items:center;gap:.16em;padding-right:.05em;vertical-align:top}
 .name-leaf{width:1em;height:1em;color:#6fd32e;transform:rotate(-10deg);font-size:.43em}
-.hero .slogan{font-size:16px;font-weight:600;text-transform:uppercase;line-height:1.4;margin:0 0 14px;color:#e2f1df}
-.hero-statement{max-width:365px;font-size:14px;line-height:1.6;margin:0 0 25px;color:#f0f6ee}
+.hero .slogan{font-size:26px;font-weight:600;text-transform:uppercase;line-height:1.4;margin:0 0 14px;color:#e2f1df; font-family: "Gelasio", serif; text-transform:capitalize; color: #e1eeab; }
+.hero-statement{max-width:365px;font-size:15px;line-height:1.6;margin:0 0 25px;color:#f0f6ee}
 .hero .actions{gap:16px}
 .hero .btn{font-size:14px}
 .decor-leaf{position:absolute;display:block;width:150px;height:220px;background:currentColor;clip-path:path('M 145 0 C 155 104 126 185 12 215 C 6 188 10 165 27 140 C 47 109 85 91 122 55 C 74 82 39 98 8 139 C -7 75 43 23 145 0 Z');pointer-events:none;z-index:0;opacity:.18;transform-origin:center}
@@ -107,7 +108,7 @@ summary::-webkit-details-marker{display:none}
 .stat span{font-size:14px;line-height:1.5;max-width:140px}
 .section-heading{text-align:center;position:relative;margin-bottom:32px}
 .section-heading .heading{margin-bottom:10px}
-.section-heading>p:last-child:not(.eyebrow){font-size:14px;margin:0;line-height:1.6}
+.section-heading>p:last-child:not(.eyebrow){font-size:16px;margin:0;line-height:1.6}
 .section-heading.light{color:white;margin-bottom:40px}
 .section-heading.light .eyebrow{color:var(--lime)}
 .section-heading.light .heading{display:flex;align-items:center;justify-content:center;gap:42px}
@@ -136,31 +137,51 @@ summary::-webkit-details-marker{display:none}
 .pledges{background:radial-gradient(ellipse at 60% 100%,#e1eee5,transparent 65%),#eef6f0;padding-block:52px 65px}
 .pledge-leaf-one{right:-1%;top:-65px;color:#26a944;opacity:.23;transform:rotate(20deg) scale(1.25);z-index:-1}
 .pledge-leaf-two{left:-100px;bottom:-55px;color:#38b854;opacity:.25;transform:rotate(20deg) scale(1.2);z-index:-1}
-.pledge-panels{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:17px}
+
+/*.pledge-panels{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:17px}
 .pledge-panel{grid-column:span 2;position:relative;text-align:center;padding:23px 23px 26px;border:1px solid #e1e9e3;border-radius:23px;background:linear-gradient(130deg,#ffffffed,#f5faf7c7);box-shadow:0 10px 15px #082f2010}
 .pledge-panels--more>.pledge-panel:nth-last-child(2){grid-column:2/span 2}
-.pledge-panels--more>.pledge-panel:last-child{grid-column:4/span 2}
+.pledge-panels--more>.pledge-panel:last-child{grid-column:4/span 2}*/
+
+
+.pledge-panels {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 17px;
+}
+
+.pledge-panel {
+    grid-column: auto;
+    position: relative;
+    text-align: center;
+    padding: 23px 23px 26px;
+    border: 1px solid #e1e9e3;
+    border-radius: 23px;
+    background: linear-gradient(130deg, #ffffffed, #f5faf7c7);
+    box-shadow: 0 10px 15px #082f2010;
+}
+
 .pledge-icon{width:51px;height:51px;color:#00851c;margin-bottom:7px;filter:drop-shadow(8px 6px 0 #9fea9229);font-size:43px}
 .pledge-panel h3{font-size:18px;font-weight:700;line-height:1.3;margin:0 0 10px;letter-spacing:-.35px}
 .pledge-panel p{font-size:16px;line-height:1.5;margin:0 auto;max-width:31ch}
 .campaign-banner{position:relative;min-height:225px;display:flex;align-items:center;isolation:isolate;background:#145a37 url('assets/9.jpg') center 43%/cover no-repeat;color:white;overflow:hidden}
 .banner-overlay{position:absolute;inset:0;background:linear-gradient(0deg,#002817f5,#00301f99 55%,#00352320);z-index:-1}
 .banner-inner{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:30px;padding-block:43px}
-.banner-inner p{border-left:6px solid #63db21;padding:5px 0 5px 22px;min-height:58px;margin:0;font-size:16px;font-weight:800;line-height:1.5;letter-spacing:-.3px;text-transform:uppercase;text-shadow:0 2px 4px #00331d60}
+.banner-inner p{border-left:6px solid #63db21;padding:5px 0 5px 22px;min-height:58px;margin:0;font-size:36px;font-weight:800;line-height:1.2;letter-spacing:-.3px;text-transform:uppercase;text-shadow:0 2px 4px #00331d60}
 .banner-inner .btn{font-size:16px;min-height:58px;padding-inline:28px;justify-self:end;white-space:nowrap;transform:none}
 .contactwrap{position:relative;isolation:isolate;background:radial-gradient(ellipse at 35% 15%,#e6f6ec,transparent 60%),#f8fbf9;padding-block:35px 105px;overflow:hidden}
 .contact-strip{display:grid;grid-template-columns:1fr 1.15fr;border-radius:22px;background:linear-gradient(110deg,#e0f3e7aa,#e6f5e9bd);padding:29px 34px;gap:36px;position:relative;z-index:1}
 .contact-strip a{text-decoration:none}
 .contact-strip h3{font-size:23px;font-weight:800;line-height:1.14;letter-spacing:-.5px;margin:0 0 12px}
-.contact-strip p{font-size:14px;line-height:1.45;margin:0;max-width:30ch}
+.contact-strip p{font-size:16px;line-height:1.45;margin:0;max-width:30ch}
 .whatsapp-contact{display:flex;align-items:flex-start;gap:24px;border-right:1px solid #6eb78b;padding-right:32px}
 .whatsapp-icon{display:grid;place-items:center;width:58px;height:58px;border-radius:13px;background:linear-gradient(135deg,#8ceaa2,#00c428 75%);box-shadow:inset 0 0 0 1px #ffffffb5;flex-shrink:0;color:white}
 .whatsapp-icon .icon{width:48px;height:48px;font-size:41px}
 .contact-arrow{display:none}
 .volunteer-contact{display:flex;align-items:center;gap:18px}
 .volunteer-contact>.icon{color:var(--green);width:38px;height:38px;font-size:32px}
-.volunteer-contact h3{font-size:18px;margin-bottom:7px}
-.volunteer-contact p{font-size:14px}
+.volunteer-contact h3{font-size:23px;margin-bottom:7px}
+.volunteer-contact p{font-size:16px}
 .volunteer-contact .btn{margin-left:auto;min-width:72px;transform:none;transition:background-color .18s ease,border-color .18s ease}
 .volunteer-contact:hover .btn{background-color:#e4f4e7;border-color:#008322}
 .contact-title{margin:35px 0 22px}
