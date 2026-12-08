@@ -202,7 +202,7 @@ summary::-webkit-details-marker{display:none}
 .footer-top .mast{font-size:27px;padding-right:42px;border-right:1px solid #ffffff36}
 .footer-top nav{font-size:14px;gap:25px}
 .footer-social{display:flex;align-items:center;gap:12px;padding-left:30px;border-left:1px solid #ffffff36}
-.footer-social a{color:#e6f0e9;font-size:16px;width:38px;height:38px;border-radius:50%;border:1px solid #ffffff40;display:flex;align-items:center;justify-content:center;transition:background .2s,border-color .2s,color .2s}
+.footer-social a{color:#e6f0e9;font-size:16px;width:38px;height:38px;border-radius:50%;border:1px solid #ffffff40;display:flex;align-items:center;justify-content:center;transition:background .2s,border-color .2s,color .2s; text-decoration:none; }
 .footer-social a:hover{background:#ffffff20;border-color:#ffffffa0;color:#fff}
 .footer-bottom{padding-block:17px 23px;border-top:1px solid #ffffff28}
 .footer-bottom p{font-size:14px;line-height:1.7;margin:0;max-width:1000px;color:#e6f0e9; margin: 0 auto; text-align: center;}
