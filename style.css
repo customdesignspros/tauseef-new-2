@@ -409,7 +409,7 @@ summary::-webkit-details-marker{display:none}
   .contact-strip{grid-template-columns:1fr;gap:22px;padding:25px 23px;border-radius:19px}
   .contact-strip h3{font-size:21px;margin-bottom:9px}
   .contact-strip p{font-size:14px}
-  .whatsapp-contact{border-right:0;border-bottom:1px solid #89c39d;padding:0 0 23px;gap:18px;align-items:center}
+  .whatsapp-contact{border-right:0;border-bottom:1px solid #89c39d;padding:0 0 23px;gap:18px;align-items:center;flex-direction:column; }
   .whatsapp-icon{width:50px;height:50px;border-radius:12px}
   .whatsapp-icon .icon{width:42px;height:42px;font-size:36px}
   .volunteer-contact{gap:17px}
